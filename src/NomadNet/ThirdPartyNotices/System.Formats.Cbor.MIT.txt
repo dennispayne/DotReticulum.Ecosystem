@@ -1,4 +1,4 @@
-System.Formats.Cbor 11.0.0
+System.Formats.Cbor 11.0.1
 Copyright © Microsoft Corporation. All rights reserved.
 
 MIT License
